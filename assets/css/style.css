@@ -202,9 +202,13 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
   position: absolute; z-index: 2; height: auto; pointer-events: none;
   filter: drop-shadow(0 12px 22px rgba(0, 0, 0, .7)) drop-shadow(0 0 14px rgba(160, 200, 255, .35));
 }
-.fb-og { width: 31%; top: 0; left: -8%; animation: float 7s ease-in-out infinite reverse; }
+.fb-og {
+  width: 32%; top: 1%; left: -8%; padding: 3.5%; border-radius: 50%;
+  background: radial-gradient(circle, #14162a 0%, #0b0c1a 62%, rgba(11, 12, 26, 0) 72%);
+  animation: float 7s ease-in-out infinite reverse;
+}
 .fb-early { width: 40%; top: 4%; right: -10%; animation: float 8s ease-in-out infinite; }
-.fb-crest { width: 42%; right: -12%; bottom: 4%; animation: float 9s ease-in-out infinite; animation-delay: -3s; }
+.fb-shield { width: 29%; right: -6%; bottom: 6%; animation: float 9s ease-in-out infinite; animation-delay: -3s; }
 .hero-floor {
   position: absolute; left: -10%; right: -10%; bottom: 0; height: 220px; z-index: 0; pointer-events: none;
   background:
@@ -454,7 +458,7 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
   .brand-logo { height: 48px; }
   .fb-og { left: -4%; }
   .fb-early { right: -4%; }
-  .fb-crest { right: -4%; }
+  .fb-shield { right: -3%; }
   .emblem { width: 250px; height: 250px; }
   .footer-cols { gap: 30px; }
 }
