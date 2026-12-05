@@ -202,11 +202,7 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
   position: absolute; z-index: 2; height: auto; pointer-events: none;
   filter: drop-shadow(0 12px 22px rgba(0, 0, 0, .7)) drop-shadow(0 0 14px rgba(160, 200, 255, .35));
 }
-.fb-og {
-  width: 32%; top: 1%; left: -8%; padding: 3.5%; border-radius: 50%;
-  background: radial-gradient(circle, #14162a 0%, #0b0c1a 62%, rgba(11, 12, 26, 0) 72%);
-  animation: float 7s ease-in-out infinite reverse;
-}
+.fb-og { width: 29%; top: 0; left: -7%; animation: float 7s ease-in-out infinite reverse; }
 .fb-early { width: 40%; top: 4%; right: -10%; animation: float 8s ease-in-out infinite; }
 .fb-shield { width: 29%; right: -6%; bottom: 6%; animation: float 9s ease-in-out infinite; animation-delay: -3s; }
 .hero-floor {
@@ -243,8 +239,8 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 .feature-card::before { content: ""; position: absolute; inset: 0 0 auto; height: 2px; background: var(--grad); opacity: .8; }
 .feature-card:hover { transform: translateY(-6px); border-color: rgba(20, 241, 198, .5); }
 .feature-ico {
-  display: block; width: 112px; height: 112px; object-fit: contain; margin: 0 0 20px;
-  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, .55)) drop-shadow(0 0 14px rgba(155, 92, 255, .35));
+  display: block; width: 124px; height: 124px; object-fit: contain; margin: 0 0 18px;
+  filter: drop-shadow(0 0 16px rgba(155, 92, 255, .35));
   transition: transform .35s ease;
 }
 .feature-card:hover .feature-ico { transform: scale(1.07) rotate(-3deg); }
