@@ -243,10 +243,11 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 .feature-card::before { content: ""; position: absolute; inset: 0 0 auto; height: 2px; background: var(--grad); opacity: .8; }
 .feature-card:hover { transform: translateY(-6px); border-color: rgba(20, 241, 198, .5); }
 .feature-ico {
-  width: 54px; height: 54px; border-radius: 14px; display: grid; place-items: center; font-size: 1.5rem; margin-bottom: 18px;
-  background: linear-gradient(135deg, rgba(20, 241, 198, .18), rgba(155, 92, 255, .25)); border: 1px solid rgba(155, 92, 255, .4);
-  box-shadow: 0 0 24px -6px rgba(155, 92, 255, .8);
+  display: block; width: 112px; height: 112px; object-fit: contain; margin: 0 0 20px;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, .55)) drop-shadow(0 0 14px rgba(155, 92, 255, .35));
+  transition: transform .35s ease;
 }
+.feature-card:hover .feature-ico { transform: scale(1.07) rotate(-3deg); }
 .feature-card h3, .step h3, .phase h3, .pass-body h3, .eligibility h3 { font-family: var(--display); font-weight: 800; text-transform: uppercase; letter-spacing: .02em; margin: 0 0 10px; font-size: 1.15rem; }
 .feature-card p, .step p, .phase p { color: var(--muted); margin: 0; }
 
